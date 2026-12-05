@@ -35,4 +35,3 @@ jobs:
         with:
           name: Todo-APK
           path: app/build/outputs/apk/debug/*.apk
-
